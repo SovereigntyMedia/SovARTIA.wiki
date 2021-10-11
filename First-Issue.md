@@ -1,5 +1,3 @@
-# Welcome to the SovARTIA wiki!
+# October 10, 2021
 
-1. This is going#  to be the first test page that I enter
-
-* Sovereignty ARTIA# 
+On this day we have come across the following information that we believe is relevant to the privacy conscious community.
